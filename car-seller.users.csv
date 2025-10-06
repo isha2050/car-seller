@@ -1,0 +1,3 @@
+_id,name,email,password,phone,address,role,createdAt,updatedAt,__v
+68c7ee40cc86e764fef42a77,admin,admin@gmail.com,$2a$10$2o/c3oAnNhPPQX8JJtjpVutNaIhvhGxSK5J4ApTCXrvYAmJx3223q,9876543211,pune,1,2025-09-15T10:45:20.302Z,2025-09-15T10:45:20.302Z,0
+68c7eea4cc86e764fef42c92,test,test@gmail.com,$2a$10$caG.2zYkwaVGzajqPnTqfu6U/QtGnVOCApwNgMazaISK.Hhf7hQVu,9876543211,pune,0,2025-09-15T10:47:00.595Z,2025-09-15T10:47:00.595Z,0
